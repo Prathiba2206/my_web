@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prathiba R — Full Stack Developer & Software Engineer</title>
+  <meta name="description" content="Portfolio of Prathiba R — Full Stack Developer building reliable web applications, thoughtful UX, and scalable backend systems." />
+  <meta name="author" content="Prathiba R" />
+  <meta property="og:title" content="Prathiba R — Full Stack Developer & Software Engineer" />
+  <meta property="og:description" content="I build reliable web applications, thoughtful user experiences, and scalable backend systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+  <canvas id="dot-canvas" aria-hidden="true"></canvas>
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo">Prathiba<span class="accent">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting fade-in">Hi, I'm</p>
+          <h1 class="hero-name fade-in" style="--delay:.1s">Prathiba R</h1>
+          <p class="hero-title fade-in" style="--delay:.2s">Full Stack Developer &amp; Software Engineer</p>
+          <p class="hero-intro fade-in" style="--delay:.3s">I build reliable web applications, thoughtful user experiences, and scalable backend systems — with a strong interest in AI-powered products.</p>
+          <div class="hero-cta fade-in" style="--delay:.4s">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="https://drive.google.com/file/d/11zxcqVuGm2AzWqw1h50BggjbR2KQZ-Mj/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary">Resume</a>
+          </div>
+        </div>
+        <div class="hero-visual fade-in" style="--delay:.3s">
+          <div class="hero-pattern">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6c5ce7" stop-opacity=".35"/>
+                  <stop offset="100%" stop-color="#00cec9" stop-opacity=".2"/>
+                </linearGradient>
+                <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0984e3" stop-opacity=".25"/>
+                  <stop offset="100%" stop-color="#a29bfe" stop-opacity=".15"/>
+                </linearGradient>
+              </defs>
+              <circle cx="70" cy="55" r="55" fill="none" stroke="url(#g1)" stroke-width="1.5"/>
+              <circle cx="140" cy="85" r="38" fill="none" stroke="url(#g2)" stroke-width="1.5"/>
+              <circle cx="95" cy="150" r="45" fill="none" stroke="url(#g1)" stroke-width="1"/>
+              <circle cx="70" cy="55" r="4" fill="#6c5ce7" opacity=".5"/>
+              <circle cx="140" cy="85" r="4" fill="#0984e3" opacity=".45"/>
+              <circle cx="95" cy="150" r="4" fill="#00b894" opacity=".4"/>
+              <line x1="70" y1="55" x2="140" y2="85" stroke="#6c5ce7" stroke-width=".6" opacity=".2"/>
+              <line x1="140" y1="85" x2="95" y2="150" stroke="#0984e3" stroke-width=".6" opacity=".2"/>
+              <line x1="95" y1="150" x2="70" y2="55" stroke="#00b894" stroke-width=".6" opacity=".2"/>
+              <circle cx="30" cy="130" r="18" fill="none" stroke="#e17055" stroke-width=".8" opacity=".2"/>
+              <circle cx="165" cy="40" r="14" fill="none" stroke="#00b894" stroke-width=".8" opacity=".2"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,40 C360,80 720,0 1440,40 L1440,60 L0,60 Z"/></svg></div>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-label fade-in">About</h2>
+        <div class="about-grid">
+          <div class="about-text fade-in">
+            <p class="about-lead">I enjoy solving practical problems through software, learning quickly, and building products that are both useful and reliable.</p>
+            <p>Currently pursuing my <strong>Integrated M.Tech in Computer Science</strong> at <strong>VIT University</strong>, I've been drawn to building things at the intersection of solid engineering and real user needs. Whether it's crafting a clean API, designing a responsive interface, or experimenting with AI tools — I care about the details that make software feel right.</p>
+            <p>When I'm not coding, I'm usually reading about new tech, working on side projects, or finding ways to make complex systems simpler.</p>
+          </div>
+          <div class="about-details fade-in" style="--delay:.15s">
+            <div class="detail-card">
+              <span class="detail-icon">🎓</span>
+              <div>
+                <strong>Integrated M.Tech, Computer Science</strong>
+                <span>VIT University</span>
+              </div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">📊</span>
+              <div>
+                <strong>CGPA 8.61</strong>
+                <span>Consistent academic performance</span>
+              </div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">📍</span>
+              <div>
+                <strong>Based in Vellore</strong>
+                <span>Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-label fade-in">Skills</h2>
+        <p class="section-subtitle fade-in">Technologies and tools I work with regularly.</p>
+        <div class="skills-grid">
+          <div class="skill-group fade-in">
+            <h3>Languages</h3>
+            <div class="skill-tags"><span>Python</span><span>Java</span><span>C++</span><span>JavaScript</span><span>SQL</span></div>
+          </div>
+          <div class="skill-group fade-in" style="--delay:.05s">
+            <h3>Frontend</h3>
+            <div class="skill-tags"><span>React.js</span><span>Next.js</span><span>HTML</span><span>CSS</span><span>Tailwind</span></div>
+          </div>
+          <div class="skill-group fade-in" style="--delay:.1s">
+            <h3>Backend</h3>
+            <div class="skill-tags"><span>Node.js</span><span>Flask</span><span>REST APIs</span></div>
+          </div>
+          <div class="skill-group fade-in" style="--delay:.15s">
+            <h3>Databases</h3>
+            <div class="skill-tags"><span>MySQL</span><span>PostgreSQL</span><span>Firebase</span><span>Supabase</span></div>
+          </div>
+          <div class="skill-group fade-in" style="--delay:.2s">
+            <h3>Cloud &amp; Tools</h3>
+            <div class="skill-tags"><span>AWS</span><span>Docker</span><span>Jenkins</span><span>Git</span><span>Linux</span></div>
+          </div>
+          <div class="skill-group fade-in" style="--delay:.25s">
+            <h3>AI / ML</h3>
+            <div class="skill-tags"><span>PyTorch</span><span>Scikit-learn</span><span>LangChain</span><span>NLP</span><span>RAG</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-divider-flip" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,20 C480,60 960,0 1440,20 L1440,60 L0,60 Z"/></svg></div>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <h2 class="section-label fade-in">Experience</h2>
+        <div class="experience-card fade-in">
+          <div class="exp-header">
+            <div>
+              <h3>Software Development Intern</h3>
+              <p class="exp-company">Christian Medical College, Vellore</p>
+            </div>
+            <span class="exp-date">Jun 2025 – Jul 2025</span>
+          </div>
+          <ul class="exp-list">
+            <li>Built a healthcare web platform for appointments and service workflows.</li>
+            <li>Developed backend APIs and authentication flows.</li>
+            <li>Improved reliability of patient data access.</li>
+            <li>Created responsive interfaces for desktop and mobile.</li>
+            <li>Added chatbot support for common user queries.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-label fade-in">Projects</h2>
+        <p class="section-subtitle fade-in">A selection of things I've built.</p>
+        <div class="projects-grid">
+          <article class="project-card fade-in">
+            <div class="project-top">
+              <svg class="project-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              <div class="project-links"><a href="https://github.com/Prathiba2206" target="_blank" rel="noopener" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></div>
+            </div>
+            <h3>AI-Powered Customer Support System</h3>
+            <p>An intelligent support platform using NLP and retrieval-augmented generation to handle queries, reduce response times, and improve satisfaction.</p>
+            <div class="project-stack"><span>Python</span><span>LangChain</span><span>RAG</span><span>Flask</span><span>React</span></div>
+          </article>
+          <article class="project-card fade-in" style="--delay:.08s">
+            <div class="project-top">
+              <svg class="project-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              <div class="project-links"><a href="https://github.com/Prathiba2206" target="_blank" rel="noopener" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></div>
+            </div>
+            <h3>Assistive Technology for the Visually Impaired</h3>
+            <p>A computer-vision and audio-feedback system to help visually impaired users navigate environments and access information independently.</p>
+            <div class="project-stack"><span>Python</span><span>PyTorch</span><span>OpenCV</span><span>NLP</span></div>
+          </article>
+          <article class="project-card fade-in" style="--delay:.16s">
+            <div class="project-top">
+              <svg class="project-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              <div class="project-links"><a href="https://github.com/Prathiba2206" target="_blank" rel="noopener" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></div>
+            </div>
+            <h3>Sanjeevani AI Risk Detection App</h3>
+            <p>A health-risk detection app using ML to analyze patient data and provide early warnings for potential medical conditions.</p>
+            <div class="project-stack"><span>Python</span><span>Scikit-learn</span><span>Flask</span><span>PostgreSQL</span></div>
+          </article>
+          <article class="project-card fade-in" style="--delay:.24s">
+            <div class="project-top">
+              <svg class="project-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              <div class="project-links"><a href="https://github.com/Prathiba2206" target="_blank" rel="noopener" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></div>
+            </div>
+            <h3>Healthcare Connect</h3>
+            <p>A comprehensive healthcare platform connecting patients with providers through appointment scheduling, service management, and real-time communication.</p>
+            <div class="project-stack"><span>React</span><span>Node.js</span><span>Firebase</span><span>REST APIs</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-divider-flip" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z"/></svg></div>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <h2 class="section-label fade-in">Certifications</h2>
+        <div class="cert-grid">
+          <div class="cert-card fade-in">
+            <div class="cert-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6c5ce7" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <div>
+              <h3>Microsoft Azure AI Fundamentals</h3>
+              <p>AI-900 · Microsoft</p>
+            </div>
+          </div>
+          <div class="cert-card fade-in" style="--delay:.1s">
+            <div class="cert-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00b894" stroke-width="1.5"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            </div>
+            <div>
+              <h3>Web Development Training</h3>
+              <p>Full Stack Web Development</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section section-alt" id="publications">
+      <div class="container">
+        <h2 class="section-label fade-in">Publications</h2>
+        <p class="section-subtitle fade-in">Academic research and contributions.</p>
+        <div class="pub-list">
+          <div class="pub-card fade-in">
+            <span class="pub-type">Conference</span>
+            <h3>IEEE Conference Publication</h3>
+            <p>Published research presented at an IEEE conference, contributing to advancements in computer science and applied technology.</p>
+          </div>
+          <div class="pub-card fade-in" style="--delay:.1s">
+            <span class="pub-type">Journal</span>
+            <h3>Accepted Journal Publication</h3>
+            <p>Peer-reviewed journal article accepted for publication, demonstrating rigorous research methodology and original findings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-divider wave-divider-flip" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,25 C600,55 840,5 1440,25 L1440,60 L0,60 Z"/></svg></div>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-label fade-in">Get in Touch</h2>
+        <p class="section-subtitle fade-in" style="max-width:520px">I'm open to internships, full-time opportunities, and meaningful collaborations. Feel free to reach out.</p>
+        <div class="contact-info fade-in" style="display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+            <a href="mailto:prathiba2206@gmail.com" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+              prathiba2206@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/prathiba-r" target="_blank" rel="noopener" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Prathiba2206" target="_blank" rel="noopener" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+            <div class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Vellore, Tamil Nadu, India
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Designed and developed by <strong>Prathiba R</strong></p>
+      <p class="footer-year">© 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
